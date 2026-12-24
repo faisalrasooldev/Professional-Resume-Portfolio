@@ -20,10 +20,10 @@
 
 ## 🌟 Quick Links to Code Repositories
 
-- ⚡ **[n8n-ai-automation-suite](https://github.com/netflixscreenservicestore-rgb/n8n-ai-automation-suite)** — 14 production workflows for automated lead generation & security auditing.
-- 🛡️ **[deepfake-detection-backend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-backend)** — FastAPI ML microservice for deepfake media classification.
-- 🖥️ **[deepfake-detection-frontend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-frontend)** — Cyberpunk forensic web UI with real-time probability meters.
-- 📜 **[Certificates](https://github.com/netflixscreenservicestore-rgb/Certificates)** — Verified certifications (n8n Academy, Anthropic, IEEE).
+- ⚡ **[n8n-ai-automation-suite](https://github.com/faisalrasooldev/n8n-ai-automation-suite)** — 14 production workflows for automated lead generation & security auditing.
+- 🛡️ **[deepfake-detection-backend](https://github.com/faisalrasooldev/deepfake-detection-backend)** — FastAPI ML microservice for deepfake media classification.
+- 🖥️ **[deepfake-detection-frontend](https://github.com/faisalrasooldev/deepfake-detection-frontend)** — Cyberpunk forensic web UI with real-time probability meters.
+- 📜 **[Certificates](https://github.com/faisalrasooldev/Certificates)** — Verified certifications (n8n Academy, Anthropic, IEEE).
 
 ---
 
