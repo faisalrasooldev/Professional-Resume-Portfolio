@@ -50,7 +50,7 @@ Whether it's designing a 42-node lead enrichment engine, training a machine lear
 
 📫 Let's connect or collaborate:
 • Email: faisal454213@gmail.com
-• GitHub: https://github.com/netflixscreenservicestore-rgb
+• GitHub: https://github.com/faisalrasooldev
 • Open for freelance automation projects, consulting, and forward-thinking engineering roles.
 ```
 
@@ -59,17 +59,17 @@ Whether it's designing a 42-node lead enrichment engine, training a machine lear
 ## 4. Featured Section (Add as Links)
 
 1. **n8n AI Automation Suite**
-   - URL: `https://github.com/netflixscreenservicestore-rgb/n8n-ai-automation-suite`
+   - URL: `https://github.com/faisalrasooldev/n8n-ai-automation-suite`
    - Title: `n8n AI Automation Suite — 14 Enterprise Workflows`
    - Description: `Curated suite of production-ready n8n automations covering lead enrichment, YouTube outreach, and vulnerability auditing.`
 
 2. **DeepScan AI Detection Microservice**
-   - URL: `https://github.com/netflixscreenservicestore-rgb/deepfake-detection-backend`
+   - URL: `https://github.com/faisalrasooldev/deepfake-detection-backend`
    - Title: `DeepScan: AI Deepfake Detection System`
    - Description: `FastAPI microservice with Scikit-Learn ML pipeline detecting digital manipulation from multimodal media features.`
 
 3. **Verified Credentials Portfolio**
-   - URL: `https://github.com/netflixscreenservicestore-rgb/Certificates`
+   - URL: `https://github.com/faisalrasooldev/Certificates`
    - Title: `Verified Certifications & Learning Journey Matrix`
    - Description: `Official repository linking n8n, Anthropic, and IEEE credentials directly to production code implementations.`
 
@@ -90,7 +90,7 @@ Whether it's designing a 42-node lead enrichment engine, training a machine lear
 - **Issuing Organization:** `Anthropic`
 - **Issue Date:** `2026`
 - **Credential ID:** `5k9mn6fgw5gb-1785459227`
-- **Credential URL:** `https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/anthropic-claude-101-certification.png`
+- **Credential URL:** `https://github.com/faisalrasooldev/Certificates/blob/main/assets/anthropic-claude-101-certification.png`
 - **Skills:** `Prompt Engineering`, `Large Language Models (LLM)`, `Anthropic Claude`
 
 ### Entry 3: Anthropic AI Fluency
@@ -98,14 +98,14 @@ Whether it's designing a 42-node lead enrichment engine, training a machine lear
 - **Issuing Organization:** `Anthropic`
 - **Issue Date:** `2026`
 - **Credential ID:** `nw726o6ncin5-1785531454`
-- **Credential URL:** `https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/anthropic-ai-fluency-framework-certification.png`
+- **Credential URL:** `https://github.com/faisalrasooldev/Certificates/blob/main/assets/anthropic-ai-fluency-framework-certification.png`
 - **Skills:** `Generative AI`, `Artificial Intelligence (AI)`
 
 ### Entry 4: IEEE Prompt Engineering
 - **Name:** `Prompt Engineering Week & Competition Excellence`
 - **Issuing Organization:** `IEEE`
 - **Issue Date:** `July 2026`
-- **Credential URL:** `https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/ieee-usa-prompt-engineering-certification.jpeg`
+- **Credential URL:** `https://github.com/faisalrasooldev/Certificates/blob/main/assets/ieee-usa-prompt-engineering-certification.jpeg`
 - **Skills:** `Prompt Engineering`, `Competitive Problem Solving`
 
 ---
